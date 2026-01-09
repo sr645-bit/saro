@@ -1,0 +1,9 @@
+Appliance,HoursUsed,Energy_kWh,Water_Liters,Temperature,Humidity
+Refrigerator,24,3.2,0,30,60
+AirConditioner,6,5.5,0,36,55
+WashingMachine,1,1.5,65,28,70
+AirCooler,8,2.8,45,38,75
+Refrigerator,24,3.0,0,28,58
+AirConditioner,5,4.8,0,34,50
+WashingMachine,1,1.2,55,26,65
+AirCooler,7,2.4,40,35,68
